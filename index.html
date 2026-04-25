@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas Al Rescate</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- PAWS RAIN BACKGROUND -->
+  <div class="paws-bg" id="pawsBg"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-paw">🐾</span>
+      <span class="logo-text">Patitas Al Rescate</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#ayuda">Ayudar</a>
+      <a href="#adopcion">Adoptar</a>
+      <a href="#donar">Donar</a>
+      <a href="#contacto" class="nav-cta">Contacto</a>
+    </nav>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Rescatando desde 2019
+      </div>
+      <h1 class="hero-title">
+        Rescatamos <em>vidas</em>,<br>
+        creamos segundas<br>
+        oportunidades
+      </h1>
+      <p class="hero-sub">Sumate a ayudar a cientos de animales a encontrar el hogar que merecen.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20adoptar">
+          <span>Quiero adoptar</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a class="btn btn-outline" href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20donar">
+          <span>Donar ahora</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">+430</span>
+          <span class="stat-label">Rescatados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">+380</span>
+          <span class="stat-label">Adoptados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">+120</span>
+          <span class="stat-label">Voluntarios</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <!-- Animated dog SVG -->
+      <div class="animal-card main-animal">
+        <div class="animal-ring"></div>
+        <svg class="dog-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- Dog body -->
+          <ellipse cx="100" cy="130" rx="52" ry="38" fill="#c8855a"/>
+          <!-- Dog head -->
+          <circle cx="100" cy="78" r="34" fill="#c8855a"/>
+          <!-- Dog ears -->
+          <ellipse cx="72" cy="62" rx="14" ry="22" fill="#a0623a" transform="rotate(-15 72 62)"/>
+          <ellipse cx="128" cy="62" rx="14" ry="22" fill="#a0623a" transform="rotate(15 128 62)"/>
+          <!-- Dog face -->
+          <circle cx="91" cy="74" r="5" fill="#2d1a0e"/>
+          <circle cx="109" cy="74" r="5" fill="#2d1a0e"/>
+          <circle cx="92" cy="73" r="1.5" fill="white"/>
+          <circle cx="110" cy="73" r="1.5" fill="white"/>
+          <!-- Dog nose -->
+          <ellipse cx="100" cy="87" rx="7" ry="5" fill="#2d1a0e"/>
+          <!-- Dog smile -->
+          <path d="M92 93 Q100 100 108 93" stroke="#2d1a0e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- Tongue -->
+          <ellipse cx="100" cy="100" rx="5" ry="6" fill="#e87e7e"/>
+          <!-- Dog legs with animation class -->
+          <rect class="leg leg-fl" x="70" y="158" width="16" height="30" rx="8" fill="#c8855a"/>
+          <rect class="leg leg-fr" x="114" y="158" width="16" height="30" rx="8" fill="#c8855a"/>
+          <rect class="leg leg-bl" x="60" y="155" width="14" height="28" rx="7" fill="#a0623a"/>
+          <rect class="leg leg-br" x="126" y="155" width="14" height="28" rx="7" fill="#a0623a"/>
+          <!-- Tail -->
+          <path class="tail" d="M148 125 Q170 100 165 80" stroke="#c8855a" stroke-width="12" fill="none" stroke-linecap="round"/>
+          <!-- Collar -->
+          <rect x="74" y="105" width="52" height="10" rx="5" fill="#e63946"/>
+          <circle cx="100" cy="115" r="4" fill="#ffd700"/>
+          <!-- Paw prints on collar -->
+          <circle cx="86" cy="110" r="2" fill="#c0392b"/>
+          <circle cx="114" cy="110" r="2" fill="#c0392b"/>
+        </svg>
+        <div class="animal-tag">¡Listo para adoptar!</div>
+      </div>
+
+      <!-- Floating mini cat -->
+      <div class="animal-card mini-animal cat-card">
+        <svg class="cat-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="45" r="28" fill="#f0c080"/>
+          <!-- Cat ears -->
+          <polygon points="28,22 18,5 38,18" fill="#f0c080"/>
+          <polygon points="72,22 82,5 62,18" fill="#f0c080"/>
+          <polygon points="29,20 22,9 37,19" fill="#e8a0b0"/>
+          <polygon points="71,20 78,9 63,19" fill="#e8a0b0"/>
+          <!-- Cat face -->
+          <circle cx="42" cy="42" r="4" fill="#2d1a0e"/>
+          <circle cx="58" cy="42" r="4" fill="#2d1a0e"/>
+          <circle cx="43" cy="41" r="1.2" fill="white"/>
+          <circle cx="59" cy="41" r="1.2" fill="white"/>
+          <!-- Nose -->
+          <polygon points="50,49 47,53 53,53" fill="#e87e7e"/>
+          <!-- Whiskers -->
+          <line x1="20" y1="50" x2="44" y2="52" stroke="#2d1a0e" stroke-width="1"/>
+          <line x1="20" y1="55" x2="44" y2="55" stroke="#2d1a0e" stroke-width="1"/>
+          <line x1="56" y1="52" x2="80" y2="50" stroke="#2d1a0e" stroke-width="1"/>
+          <line x1="56" y1="55" x2="80" y2="55" stroke="#2d1a0e" stroke-width="1"/>
+          <!-- Smile -->
+          <path d="M45 57 Q50 62 55 57" stroke="#2d1a0e" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <!-- Body -->
+          <ellipse cx="50" cy="78" rx="22" ry="16" fill="#f0c080"/>
+          <!-- Paws -->
+          <ellipse cx="36" cy="90" rx="8" ry="5" fill="#f0c080"/>
+          <ellipse cx="64" cy="90" rx="8" ry="5" fill="#f0c080"/>
+          <!-- Tail -->
+          <path class="cat-tail" d="M68 80 Q90 70 85 50 Q80 35 90 30" stroke="#f0c080" stroke-width="7" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="mini-tag">🐱 Luna</span>
+      </div>
+
+      <!-- Floating paw prints -->
+      <div class="floating-paw paw-1">🐾</div>
+      <div class="floating-paw paw-2">🐾</div>
+      <div class="floating-paw paw-3">🐾</div>
+    </div>
+  </section>
+
+  <!-- COUNTER STRIP -->
+  <div class="counter-strip">
+    <div class="strip-item">
+      <span class="strip-icon">🐕</span>
+      <span>+430 animales rescatados este año</span>
+    </div>
+    <div class="strip-separator">🐾</div>
+    <div class="strip-item">
+      <span class="strip-icon">🏠</span>
+      <span>+380 hogares felices</span>
+    </div>
+    <div class="strip-separator">🐾</div>
+    <div class="strip-item">
+      <span class="strip-icon">❤️</span>
+      <span>+120 voluntarios activos</span>
+    </div>
+    <div class="strip-separator">🐾</div>
+    <div class="strip-item">
+      <span class="strip-icon">🚑</span>
+      <span>+200 tratamientos veterinarios</span>
+    </div>
+  </div>
+
+  <!-- AYUDA -->
+  <section id="ayuda" class="section section-help">
+    <div class="section-header">
+      <div class="section-eyebrow">¿Cómo participar?</div>
+      <h2 class="section-title">Formas de ayudar</h2>
+      <p class="section-sub">Cada gesto cuenta. Elegí cómo querés hacer la diferencia.</p>
+    </div>
+    <div class="help-grid">
+      <div class="help-card" style="--card-delay: 0s">
+        <div class="help-icon-wrap" style="--icon-color: #f9a825">
+          <span class="help-icon">🐾</span>
+        </div>
+        <h3>Padrino</h3>
+        <p>Apadriná un animal y financiá su cuidado mensual hasta que encuentre hogar.</p>
+        <a href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20ser%20padrino" class="help-link">Ser padrino →</a>
+      </div>
+      <div class="help-card" style="--card-delay: 0.1s">
+        <div class="help-icon-wrap" style="--icon-color: #42a5f5">
+          <span class="help-icon">🏠</span>
+        </div>
+        <h3>Tránsito</h3>
+        <p>Abrí las puertas de tu casa temporalmente mientras el animal espera su hogar definitivo.</p>
+        <a href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20hacer%20transito" class="help-link">Ser tránsito →</a>
+      </div>
+      <div class="help-card" style="--card-delay: 0.2s">
+        <div class="help-icon-wrap" style="--icon-color: #66bb6a">
+          <span class="help-icon">🚗</span>
+        </div>
+        <h3>Traslados</h3>
+        <p>Ayudanos a mover animales al veterinario, tránsitos y eventos de adopción.</p>
+        <a href="https://wa.me/NUMERO_WHATSAPP?text=Puedo%20hacer%20traslados" class="help-link">Sumarme →</a>
+      </div>
+      <div class="help-card" style="--card-delay: 0.3s">
+        <div class="help-icon-wrap" style="--icon-color: #ab47bc">
+          <span class="help-icon">📸</span>
+        </div>
+        <h3>Fotógrafo</h3>
+        <p>Unas buenas fotos pueden cambiar el destino de un animal. ¿Tenés cámara y amor?</p>
+        <a href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20ser%20fotografo" class="help-link">Colaborar →</a>
+      </div>
+      <div class="help-card" style="--card-delay: 0.4s">
+        <div class="help-icon-wrap" style="--icon-color: #ef5350">
+          <span class="help-icon">🙋</span>
+        </div>
+        <h3>Voluntario</h3>
+        <p>Sumá tiempo, energía y amor. Siempre necesitamos manos solidarias.</p>
+        <a href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20ser%20voluntario" class="help-link">Ser voluntario →</a>
+      </div>
+      <div class="help-card" style="--card-delay: 0.5s">
+        <div class="help-icon-wrap" style="--icon-color: #26a69a">
+          <span class="help-icon">🛒</span>
+        </div>
+        <h3>Insumos</h3>
+        <p>Donación de alimento, medicamentos, mantas, jaulas y todo lo necesario.</p>
+        <a href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20donar%20insumos" class="help-link">Ver lista →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO DE ADOPCION -->
+  <section class="section section-process">
+    <div class="section-header">
+      <div class="section-eyebrow">Proceso</div>
+      <h2 class="section-title">¿Cómo adoptás?</h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-icon">💬</div>
+        <h4>Contactanos</h4>
+        <p>Escribinos por WhatsApp o redes sociales</p>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-icon">📝</div>
+        <h4>Formulario</h4>
+        <p>Completás un formulario de adopción responsable</p>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-icon">🏠</div>
+        <h4>Visita</h4>
+        <p>Realizamos una visita previa al hogar</p>
+      </div>
+      <div class="process-arrow">→</div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <div class="step-icon">🐾</div>
+        <h4>¡Familia!</h4>
+        <p>El animal llega a su hogar para siempre</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADOPCION GALLERY -->
+  <section id="adopcion" class="section section-adopt">
+    <div class="section-header light">
+      <div class="section-eyebrow">Esperando un hogar</div>
+      <h2 class="section-title">En adopción</h2>
+      <p class="section-sub">Estos ángeles necesitan una familia. ¿Podrías ser su hogar?</p>
+    </div>
+    <div class="animals-grid">
+      <div class="animal-profile">
+        <div class="animal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=400&fit=crop" alt="Perro en adopción">
+          <div class="animal-overlay">
+            <a href="https://wa.me/NUMERO_WHATSAPP?text=Me%20interesa%20Max" class="overlay-btn">¡Me interesa!</a>
+          </div>
+          <div class="animal-status adopted-tag">Disponible</div>
+        </div>
+        <div class="animal-info">
+          <h4>Max</h4>
+          <p>3 años · Mestizo · Macho</p>
+          <div class="animal-traits">
+            <span>🐕 Juguetón</span>
+            <span>✅ Vacunado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="animal-profile">
+        <div class="animal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=400&h=400&fit=crop" alt="Gato en adopción">
+          <div class="animal-overlay">
+            <a href="https://wa.me/NUMERO_WHATSAPP?text=Me%20interesa%20Luna" class="overlay-btn">¡Me interesa!</a>
+          </div>
+          <div class="animal-status">Disponible</div>
+        </div>
+        <div class="animal-info">
+          <h4>Luna</h4>
+          <p>2 años · Doméstica · Hembra</p>
+          <div class="animal-traits">
+            <span>🐱 Cariñosa</span>
+            <span>✅ Castrada</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="animal-profile">
+        <div class="animal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&h=400&fit=crop" alt="Perro en adopción">
+          <div class="animal-overlay">
+            <a href="https://wa.me/NUMERO_WHATSAPP?text=Me%20interesa%20Coco" class="overlay-btn">¡Me interesa!</a>
+          </div>
+          <div class="animal-status">Disponible</div>
+        </div>
+        <div class="animal-info">
+          <h4>Coco</h4>
+          <p>1 año · Mestizo · Macho</p>
+          <div class="animal-traits">
+            <span>🐕 Activo</span>
+            <span>✅ Vacunado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="animal-profile">
+        <div class="animal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?w=400&h=400&fit=crop" alt="Gato en adopción">
+          <div class="animal-overlay">
+            <a href="https://wa.me/NUMERO_WHATSAPP?text=Me%20interesa%20Mochi" class="overlay-btn">¡Me interesa!</a>
+          </div>
+          <div class="animal-status">Disponible</div>
+        </div>
+        <div class="animal-info">
+          <h4>Mochi</h4>
+          <p>4 años · Persa · Hembra</p>
+          <div class="animal-traits">
+            <span>🐱 Tranquila</span>
+            <span>✅ Castrada</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="animal-profile">
+        <div class="animal-img-wrap">
+          <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400&h=400&fit=crop" alt="Cachorro en adopción">
+          <div class="animal-overlay">
+            <a href="https://wa.me/NUMERO_WHATSAPP?text=Me%20interesa%20Rocky" class="overlay-btn">¡Me interesa!</a>
+          </div>
+          <div class="animal-status">Disponible</div>
+        </div>
+        <div class="animal-info">
+          <h4>Rocky</h4>
+          <p>6 meses · Mestizo · Macho</p>
+          <div class="animal-traits">
+            <span>🐾 Cachorro</span>
+            <span>✅ Vacunado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="animal-profile cta-card">
+        <div class="cta-card-inner">
+          <span class="cta-paw">🐾</span>
+          <h4>¿Querés ver más?</h4>
+          <p>Tenemos muchos más animales esperando su hogar</p>
+          <a href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20ver%20animales%20en%20adopcion" class="btn btn-primary">Ver todos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section-testimonials">
+    <div class="section-header">
+      <div class="section-eyebrow">Historias reales</div>
+      <h2 class="section-title">Familias felices</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <p>Adoptamos a Teo hace 6 meses y cambió nuestras vidas completamente. El proceso fue muy claro y el acompañamiento increíble.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div>
+            <strong>María Laura</strong>
+            <span>Adoptó a Teo 🐕</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card featured-testimonial">
+        <div class="testimonial-quote">"</div>
+        <p>Llevan adelante este trabajo con una dedicación y amor impresionantes. Somos padrinos hace 2 años y es lo mejor que hicimos.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">R</div>
+          <div>
+            <strong>Roberto y Ana</strong>
+            <span>Padrinos desde 2024 🐾</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <p>Nunca pensé que adoptar podría ser tan gratificante. Luna llegó a casa y se adueñó del lugar desde el primer día.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div>
+            <strong>Sofía</strong>
+            <span>Adoptó a Luna 🐱</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONAR -->
+  <section id="donar" class="section section-donate">
+    <div class="donate-container">
+      <div class="donate-text">
+        <div class="section-eyebrow light">Cada peso ayuda</div>
+        <h2 class="section-title light">Tu ayuda salva vidas</h2>
+        <p>Con tu donación podemos pagar tratamientos veterinarios, alimento, vacunas y mucho más.</p>
+        <ul class="donate-list">
+          <li>💉 $500 paga una vacuna</li>
+          <li>🍖 $1.000 alimenta a un animal por una semana</li>
+          <li>🏥 $5.000 cubre una consulta veterinaria</li>
+          <li>💊 $10.000 financia un tratamiento completo</li>
+        </ul>
+        <div class="donate-actions">
+          <a class="btn btn-warm" href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20donar">
+            Donar ahora ❤️
+          </a>
+          <a class="btn btn-outline-light" href="https://wa.me/NUMERO_WHATSAPP?text=Quiero%20ser%20padrino">
+            Ser padrino mensual
+          </a>
+        </div>
+      </div>
+      <div class="donate-visual">
+        <!-- Animated heart with paw -->
+        <div class="heart-paw-container">
+          <svg class="heart-svg" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+            <path class="heart-path" d="M100 155 L20 80 C5 60 5 35 25 22 C45 9 70 18 100 45 C130 18 155 9 175 22 C195 35 195 60 180 80 Z" fill="#e63946" opacity="0.9"/>
+            <text x="72" y="110" font-size="48">🐾</text>
+          </svg>
+          <div class="heart-rings">
+            <div class="heart-ring r1"></div>
+            <div class="heart-ring r2"></div>
+            <div class="heart-ring r3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="contacto" class="cta-section">
+    <div class="cta-content">
+      <div class="cta-paws-row">
+        <span>🐾</span><span>🐾</span><span>🐾</span>
+      </div>
+      <h2>¿Listo para cambiar una vida?</h2>
+      <p>Cada llamada, cada mensaje, cada adopción marca una diferencia real.</p>
+      <div class="cta-btns">
+        <a class="btn btn-white" href="https://wa.me/NUMERO_WHATSAPP?text=Hola%2C%20quiero%20ayudar">Escribinos por WhatsApp</a>
+        <a class="btn btn-outline-white" href="https://instagram.com">Ver Instagram</a>
+      </div>
+    </div>
+    <!-- Animated walking paws trail -->
+    <div class="paw-trail">
+      <span class="trail-paw" style="--d:0s">🐾</span>
+      <span class="trail-paw" style="--d:0.4s">🐾</span>
+      <span class="trail-paw" style="--d:0.8s">🐾</span>
+      <span class="trail-paw" style="--d:1.2s">🐾</span>
+      <span class="trail-paw" style="--d:1.6s">🐾</span>
+      <span class="trail-paw" style="--d:2s">🐾</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-paw large">🐾</span>
+        <div>
+          <h3>Patitas Al Rescate</h3>
+          <p>Rescatando vidas con amor desde 2019</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Links</h4>
+        <a href="#ayuda">Cómo ayudar</a>
+        <a href="#adopcion">Adopción</a>
+        <a href="#donar">Donar</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/NUMERO_WHATSAPP">📱 WhatsApp</a>
+        <a href="https://instagram.com">📸 Instagram</a>
+        <a href="https://facebook.com">📘 Facebook</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Patitas Al Rescate · Hecho con ❤️ por <strong>NexoDev</strong></p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/NUMERO_WHATSAPP" class="whatsapp-float" title="Escribinos por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="float-pulse"></span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
